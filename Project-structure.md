@@ -30,7 +30,7 @@ Every module in this project should use the root pom as parent and the bom as de
 
 Since the dependency versions are centralized in the bom file, version should **not** be present when declaring a dependency for a module. In case of dependencies not present in the bom, update the bom with the new dependency prior to include it in the module pom:
 
-```
+```xml
         <dependency>
             <groupId>commons-cli</groupId>
             <artifactId>commons-cli</artifactId>
