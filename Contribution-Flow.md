@@ -1,0 +1,1 @@
+- Each PR must have a clear and delimited intention, and it must be reflected in a single issue
