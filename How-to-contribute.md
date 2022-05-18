@@ -47,10 +47,8 @@ the quality gate is not achieved. You can access to the Sonar analysis and check
 the code.
 
 
-## Non-code contributions
+## Non-functional contributions
 
 You can contribute to any documentation file fixing typos, adding translations, or clarifying 
 points that are not well-enough explained. In those cases, there is no need for bounding 
 the change to any issue. 
-
-If your contribution is impactful you will be acknowledged.
