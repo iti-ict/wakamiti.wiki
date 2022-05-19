@@ -9,8 +9,7 @@ Please read this guide before contributing to this project.
 1. Create a Pull Request to merge into `main`
 1. Check the result of the PR build. If the build fails for any reason (failing tests, code quality gate, etc.), 
 make the proper changes and push again until the build phase finish successfully.
-1. Project maintainers will review your contribution and they will accept or reject it. If it is rejected, 
-feel free to engage into a (friendly) discussion via the PR comments.
+1. Project maintainers will review your contribution and they will accept or reject it.
 1. If your contribution is finally accepted and merged into the main branch, you will be 
 acknowledged in the `README` and the documentation site of the project (unless you ask not to).
 
@@ -47,8 +46,16 @@ the quality gate is not achieved. You can access to the Sonar analysis and check
 the code.
 
 
-## Non-functional contributions
+> Your well-meaning contribution may be not accepted by the maintainers of the project for 
+> other factors not listed here. If that is the case, feel free to ask the reasons and engage in a friendly discussion. And, more than 
+> anything... *be polite*. Any kind of of rude or inappropriate interaction would end up in automatic 
+> rejection of the current and future contributions.
+
+
+### Exception: Non-functional contributions
 
 You can contribute to any documentation file fixing typos, adding translations, or clarifying 
-points that are not well-enough explained. In those cases, there is no need for bounding 
-the change to any issue. 
+points that are not well-enough explained. In those cases, the only requirement is to state clearly 
+the intention in the PR.
+
+
