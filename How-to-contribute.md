@@ -8,10 +8,10 @@ Please read this guide before contributing to this project.
 1. Make the proper changes in the code
 1. Create a Pull Request to merge into `main`
 1. Check the result of the PR build. If the build fails for any reason (failing tests, code quality gate, etc.), 
-make the proper changes and push again until the build phase finish successfully.
+make the proper changes and push again until the build phase finishes successfully.
 1. Project maintainers will review your contribution and they will accept or reject it.
 1. If your contribution is finally accepted and merged into the main branch, you will be 
-acknowledged in the `README` and the documentation site of the project (unless you ask not to).
+acknowledged in the `README` file and the documentation site of the project (unless you ask not to).
 
 
 ## PR requirements
