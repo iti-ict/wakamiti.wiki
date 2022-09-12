@@ -33,7 +33,7 @@ each iteration, using the identifier:
 kukumo/kukumo:1.x
 ```
 
-Each time a new version is generated, it should be pushed to the Docker Hub repository.
+Each time a new version is tagged, it will be pushed automatically to the Docker Hub repository.
 
 In addition, it would be pushed as well a copy of the image but with the identifier 
 
