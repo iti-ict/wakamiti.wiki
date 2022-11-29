@@ -30,7 +30,7 @@ to the `main` branch. A good guideline would be the number of changes in the
 Stable Docker images have a regular version number that would be increased by one 
 each iteration, using the identifier:
 ```
-kukumo/kukumo:1.x
+wakamiti/wakamiti:1.x
 ```
 
 Each time a new version is tagged, it will be pushed automatically to the Docker Hub repository.
@@ -38,7 +38,7 @@ Each time a new version is tagged, it will be pushed automatically to the Docker
 In addition, it would be pushed as well a copy of the image but with the identifier 
 
 ```
-kukumo/kukumo:latest
+wakamiti/wakamiti:latest
 ``` 
 
 so that regular users can use the `latest` stable version without caring about the actual 
@@ -69,7 +69,7 @@ The automated build script
 would create a new Docker image and push it to Docker Hub.
 This image would always have the same identifier:
 ```
-kukumo/kukumo:alpha
+wakamiti/wakamiti:alpha
 ```
 Thus, this image will be continuously replaced with the latest changes.
 
