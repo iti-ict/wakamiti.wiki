@@ -15,3 +15,4 @@ Below there is a diagram representing the flow:
 ![wakamiti-gitflow](https://user-images.githubusercontent.com/102146178/236180332-9e1540c6-b95d-4d03-8d95-c387c663733c.png)
 
 - [See more](https://roalcantara.medium.com/a-guide-to-improve-the-git-hub-flow-and-commits-messages-b495461e1115)
+- [Commit message conventions](https://www.paulsblog.dev/write-better-git-commit-messages-to-increase-your-productivity/#a-step-furtheruse-conventional-commits)
