@@ -1,4 +1,3 @@
-# Entendiendo los dos niveles de abastracción en Gherkin
 
 ## Partes de los feature:
 - **Característica**: Se usará el título de la definición. Si la implementación tiene otro título, se desechará.
