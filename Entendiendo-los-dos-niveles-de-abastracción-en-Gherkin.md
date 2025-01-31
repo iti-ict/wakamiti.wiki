@@ -50,16 +50,16 @@ Feature: El título diferente de una característica
     Descipción larga del primer escenario en la parte de implementación
 	
     Given el parámetro de ruta 'id' con el valor '30'
-	And que se ejecuta el script SQL del fichero 'data/users.sql'
+    And que se ejecuta el script SQL del fichero 'data/users.sql'
     When se elimina el usuario
     Then el código de respuesta HTTP es 204
-	And el usuario identificado por '30' no existe en la tabla owners
+    And el usuario identificado por '30' no existe en la tabla owners
 
 
   @ID-02
   # redefinition.stepMap: 1-1-1
   Scenario: Segundo escenario cba
-	Descipción larga del segundo escenario en la parte de implementación
+    Descipción larga del segundo escenario en la parte de implementación
 	
     Given el parámetro de ruta 'id' con el valor '2000'
     When se elimina el usuario
